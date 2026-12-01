@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg-man-united-home-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="pat-man-united-home-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DA291C" />
+      <stop offset="100%" stop-color="#7F1D1D" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg-man-united-home-2)" />
+  <circle cx="300" cy="270" r="210" fill="#FBE122" opacity="0.08" />
+
+  <!-- Jersey Silhouette -->
+  <g filter="url(#shadow)">
+    <path d="M235 125 L165 155 L110 245 L165 280 L198 228 L198 465 Q300 480 402 465 L402 228 L435 280 L490 245 L435 155 L365 125 Q300 162 235 125 Z"
+      fill="url(#pat-man-united-home-2)" stroke="#FBE122" stroke-width="3" stroke-linejoin="round" />
+    <!-- Collar -->
+    <path d="M235 125 Q300 170 365 125 Q340 112 300 115 Q260 112 235 125 Z"
+      fill="#111827" stroke="#FBE122" stroke-width="2.5" />
+    <!-- Sleeve Cuffs -->
+    <path d="M110 245 L165 280 L172 268 L118 233 Z" fill="#FBE122" />
+    <path d="M490 245 L435 280 L428 268 L482 233 Z" fill="#FBE122" />
+    
+    <!-- Back Number -->
+    <text x="300" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="96" fill="#FFFFFF" opacity="0.92">10</text>
+    <text x="300" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="20" letter-spacing="3" fill="#FFFFFF" opacity="0.9">MUFC</text>
+  
+  </g>
+
+  <!-- Label Footer -->
+  <rect x="40" y="505" width="520" height="62" rx="14" fill="#0F172A" fill-opacity="0.82" />
+  <text x="300" y="532" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="18" fill="#FFFFFF" letter-spacing="1">MANCHESTER UNITED</text>
+  <text x="300" y="553" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="12" fill="#FBE122" letter-spacing="1.5">HOME 2024/25 • ORIGINAL • TAMPAK BELAKANG</text>
+</svg>
