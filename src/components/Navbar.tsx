@@ -9,7 +9,6 @@ import {
   ShieldCheck,
   ShoppingBag,
   ShoppingCart,
-  UserCheck,
   X,
 } from "lucide-react";
 import { useCart } from "@/context/CartContext";
@@ -85,14 +84,6 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <Link
-            href="/admin"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50"
-          >
-            <UserCheck className="h-3.5 w-3.5" />
-            Admin
-          </Link>
-
-          <Link
             href="/keranjang"
             className="relative inline-flex items-center gap-2 rounded-xl bg-slate-900 px-3.5 py-2 text-sm font-semibold text-white hover:bg-slate-800 transition-colors"
             aria-label="Keranjang Belanja"
@@ -141,13 +132,6 @@ export function Navbar() {
                 </Link>
               );
             })}
-            <Link
-              href="/admin"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
-            >
-              Panel Admin
-            </Link>
           </div>
         </div>
       )}

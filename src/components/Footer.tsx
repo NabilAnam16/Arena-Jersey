@@ -70,11 +70,6 @@ export function Footer() {
                   Pesanan Saya
                 </Link>
               </li>
-              <li>
-                <Link href="/admin" className="hover:text-emerald-400">
-                  Login Admin
-                </Link>
-              </li>
             </ul>
           </div>
         </div>
