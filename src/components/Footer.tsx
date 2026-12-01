@@ -7,8 +7,22 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-10">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-2">
-            <h3 className="text-lg font-extrabold text-white">GARUDAKIT</h3>
-            <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-400">
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/arena-jersey-logo.jpg"
+                alt="Logo Arena Jersey"
+                className="h-11 w-11 rounded-xl object-cover ring-1 ring-amber-400/30"
+              />
+              <div>
+                <h3 className="text-lg font-extrabold text-white">
+                  ARENA JERSEY
+                </h3>
+                <p className="text-[11px] font-semibold uppercase tracking-widest text-emerald-400">
+                  Original Jersey Store
+                </p>
+              </div>
+            </div>
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-400">
               Toko jersey bola original terpercaya di Indonesia. Menyediakan
               jersey resmi Timnas Indonesia, Liga Inggris, La Liga, Serie A, dan
               Liga 1 Indonesia dengan jaminan keaslian 100%.
@@ -75,7 +89,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
-          © {new Date().getFullYear()} Garudakit Store. Seluruh hak cipta
+          © {new Date().getFullYear()} Arena Jersey. Seluruh hak cipta
           dilindungi.
         </div>
       </div>

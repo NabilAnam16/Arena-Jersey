@@ -7,7 +7,6 @@ import {
   Menu,
   PackageSearch,
   ShieldCheck,
-  ShoppingBag,
   ShoppingCart,
   X,
 } from "lucide-react";
@@ -46,13 +45,15 @@ export function Navbar() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <Link
           href="/"
-          className="flex items-center gap-2 font-extrabold tracking-tight text-slate-900"
+          className="flex items-center gap-2.5 font-extrabold tracking-tight text-slate-900"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm">
-            <ShoppingBag className="h-5 w-5" />
-          </span>
+          <img
+            src="/images/arena-jersey-logo.jpg"
+            alt="Logo Arena Jersey"
+            className="h-10 w-10 rounded-xl object-cover shadow-sm ring-1 ring-slate-200"
+          />
           <div className="leading-none">
-            <span className="block text-base sm:text-lg">GARUDAKIT</span>
+            <span className="block text-base sm:text-lg">ARENA JERSEY</span>
             <span className="block text-[10px] font-semibold tracking-widest text-emerald-700 uppercase">
               Original Jersey Store
             </span>

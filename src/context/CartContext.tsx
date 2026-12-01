@@ -3,8 +3,8 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
 import type { CartItem, LocalOrderRecord } from "@/types";
 
-const CART_STORAGE_KEY = "garudakit_cart_v1";
-const ORDERS_STORAGE_KEY = "garudakit_orders_v1";
+const CART_STORAGE_KEY = "arenajersey_cart_v1";
+const ORDERS_STORAGE_KEY = "arenajersey_orders_v1";
 
 interface CartContextValue {
   items: CartItem[];

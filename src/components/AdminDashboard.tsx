@@ -506,7 +506,7 @@ export function AdminDashboard() {
                 required
                 value={loginEmail}
                 onChange={(e) => setLoginEmail(e.target.value)}
-                placeholder="admin@garudakit.id"
+                placeholder="admin@arenajersey.id"
                 className="mt-1 w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:outline-none"
               />
             </div>
@@ -544,7 +544,7 @@ export function AdminDashboard() {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-extrabold text-slate-900">
-            Dashboard Admin Garudakit
+            Dashboard Admin Arena Jersey
           </h1>
           <p className="text-xs text-slate-500">Login sebagai: {userEmail}</p>
         </div>

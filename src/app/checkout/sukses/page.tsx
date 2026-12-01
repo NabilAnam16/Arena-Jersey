@@ -114,7 +114,7 @@ function CheckoutSuccessContent() {
         <p className="mt-2 text-sm text-slate-600">
           {orderId
             ? `Nomor pesanan ${orderId} sedang diproses.`
-            : "Terima kasih telah berbelanja di Garudakit."}
+            : "Terima kasih telah berbelanja di Arena Jersey."}
         </p>
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
           <Link

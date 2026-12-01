@@ -1,4 +1,4 @@
-# Garudakit — Toko Online Jersey Bola Original
+# Arena Jersey — Toko Online Jersey Bola Original
 
 Website e-commerce **Jersey Bola Original** berbahasa Indonesia dengan desain *mobile-first*, dibangun menggunakan **Next.js (App Router)**, **Tailwind CSS**, **Supabase**, **Midtrans Snap (Sandbox)**, dan **Biteship API**.
 
@@ -60,8 +60,8 @@ Buka [http://localhost:3000](http://localhost:3000).
    - `SUPABASE_SERVICE_ROLE_KEY` (`service_role` secret key — **jangan pernah terekspos ke client**)
 5. **Membuat Akun Admin**:
    - Buka menu **Authentication → Users → Add user → Create new user**.
-   - Masukkan email & password admin (misal `admin@garudakit.id`), centang *Auto Confirm User*.
-   - Masukkan email tersebut ke `ADMIN_ALLOWED_EMAILS=admin@garudakit.id` di `.env.local`.
+   - Masukkan email & password admin (misal `admin@arenajersey.id`), centang *Auto Confirm User*.
+   - Masukkan email tersebut ke `ADMIN_ALLOWED_EMAILS=admin@arenajersey.id` di `.env.local`.
 
 ---
 

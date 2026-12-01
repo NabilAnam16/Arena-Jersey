@@ -1,5 +1,5 @@
 -- ============================================================================
--- Garudakit / JerseyBola Original Store - Supabase Database Schema
+-- Arena Jersey - Supabase Database Schema
 -- Jalankan SQL ini di Supabase SQL Editor (Project -> SQL Editor -> New Query)
 -- ============================================================================
 

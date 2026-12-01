@@ -5,9 +5,12 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Garudakit | Toko Jersey Bola Original Indonesia",
+  title: "Arena Jersey | Toko Jersey Bola Original Indonesia",
   description:
     "Toko online jersey sepak bola original berlisensi resmi: Timnas Indonesia, Liga Inggris, La Liga, Serie A, dan Liga 1.",
+  icons: {
+    icon: "/images/arena-jersey-logo.jpg",
+  },
 };
 
 export default function RootLayout({
