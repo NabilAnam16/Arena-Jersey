@@ -39,6 +39,11 @@ export async function PATCH(
     if (typeof body.is_active === "boolean") updates.is_active = body.is_active;
     if (typeof body.is_featured === "boolean")
       updates.is_featured = body.is_featured;
+    if (Array.isArray(body.images)) {
+      updates.images = body.images.filter(
+        (img: unknown) => typeof img === "string" && img.trim().length > 0
+      );
+    }
 
     if (Object.keys(updates).length > 0) {
       const { error: prodErr } = await supabase

@@ -232,3 +232,10 @@ CREATE POLICY "Public can read variants of active products"
 -- Tidak ada policy SELECT/INSERT/UPDATE/DELETE untuk anon/authenticated pada
 -- tabel orders, order_items, dan shipments.
 -- Service Role (server-side API routes) otomatis melewati RLS.
+
+-- ============================================================================
+-- STORAGE BUCKET UNTUK FOTO PRODUK (Opsional - otomatis dibuat saat upload)
+-- ============================================================================
+INSERT INTO storage.buckets (id, name, public)
+VALUES ('product-images', 'product-images', true)
+ON CONFLICT (id) DO NOTHING;
